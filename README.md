@@ -49,43 +49,19 @@ Creo aplicaciones web, sistemas administrativos y soluciones digitales que resue
 
 <br>
 
-<!-- FEATURED PROJECTS (sin tabla) -->
+<!-- FEATURED PROJECTS -->
 <h3 align="center">🚀 Proyectos destacados</h3>
 
 <p align="center">
-  <b>🖥️ PostAdmin / TiendaControl</b><br>
-  <sub>Escritorio para inventario, ventas, cajas y administración de negocio.</sub><br>
-  <code>Electron</code> <code>JavaScript</code> <code>SQLite</code>
-</p>
-
-<p align="center">
-  <b>🏨 CoreSys</b><br>
-  <sub>Plataforma interna de gestión hotelera.</sub><br>
-  <code>Angular</code> <code>Tailwind CSS</code>
-</p>
-
-<p align="center">
-  <b>🌐 Iguana House</b><br>
-  <sub>Sistema hotelero con panel administrativo y portal de clientes.</sub><br>
-  <code>Angular</code> <code>Bootstrap</code>
-</p>
-
-<p align="center">
-  <b>🐾 Veterinary System</b><br>
-  <sub>Escritorio con CRUD y reportes de gestión.</sub><br>
-  <code>Java</code> <code>MySQL</code>
-</p>
-
-<p align="center">
-  <b>⚖️ Estado Jurídico</b><br>
-  <sub>Landing page profesional.</sub><br>
-  <code>Frontend</code>
-</p>
-
-<p align="center">
-  <b>🎨 Mundo Explorer</b><br>
-  <sub>Identidad visual, publicidad digital y apoyo a procesos del negocio.</sub><br>
-  <code>Design</code> <code>Digital Solutions</code>
+  <img src="./assets/projects/postadmin.svg" width="48%" alt="PostAdmin / TiendaControl">
+  <img src="./assets/projects/coresys.svg" width="48%" alt="CoreSys">
+  <br>
+  <img src="./assets/projects/iguana-house.svg" width="48%" alt="Iguana House">
+  <img src="./assets/projects/veterinary.svg" width="48%" alt="Veterinary System">
+  <br>
+  <img src="./assets/projects/estado-juridico.svg" width="48%" alt="Estado Jurídico">
+  <img src="./assets/projects/mundo-explorer.svg" width="48%" alt="Mundo Explorer">
+  <br>
 </p>
 
 <br>
